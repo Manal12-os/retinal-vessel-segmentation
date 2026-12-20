@@ -23,3 +23,6 @@ report_assets/
 .idea/
 .DS_Store
 *.bak
+
+*.bak
+.ipynb_checkpoints/
