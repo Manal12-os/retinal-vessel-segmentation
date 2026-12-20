@@ -1,8 +1,25 @@
+# Virtual environment & Python cache
 .venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
+
+# Jupyter checkpoints
 .ipynb_checkpoints/
-*.ipynb.bak
+
+# Datasets (keep them local; link sources in README.md)
 data/
+
+# Trained model weights (large binary)
 models/*.pth
+models/*.pt
+
+# Generated outputs & report assets (optional: keep small CSVs if you want)
 results/
+report_assets/
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+*.bak
